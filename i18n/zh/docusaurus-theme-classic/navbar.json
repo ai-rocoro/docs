@@ -1,0 +1,14 @@
+{
+  "docs": {
+    "sidebar": {
+      "category": {
+        "label": "文档"
+      }
+    }
+  },
+  "theme": {
+    "navbar": {
+      "title": "LLM Share Network"
+    }
+  }
+}

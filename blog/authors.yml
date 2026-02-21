@@ -1,0 +1,15 @@
+# Blog Authors Configuration
+
+authors:
+  admin:
+    name: LLM Share Network
+    title: Documentation Team
+    url: https://llm-share-network.io
+    image_url: https://github.com/llm-share-network.png
+    email: docs@llm-share-network.io
+    
+  contributor:
+    name: Community Contributor
+    title: Community Member
+    url: https://github.com
+    image_url: https://github.com/github.png
